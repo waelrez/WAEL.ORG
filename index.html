@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Wael Briki | Official Profile</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Orbitron',sans-serif;
+}
+
+body{
+    background:#0a0a0f;
+    color:white;
+    text-align:center;
+    overflow-x:hidden;
+}
+
+/* Animated Background */
+body::before{
+    content:"";
+    position:fixed;
+    width:200%;
+    height:200%;
+    background:radial-gradient(circle,#00f5ff22,transparent 70%);
+    animation:movebg 10s linear infinite;
+    z-index:-1;
+}
+
+@keyframes movebg{
+    0%{transform:translate(-25%,-25%)}
+    50%{transform:translate(-35%,-35%)}
+    100%{transform:translate(-25%,-25%)}
+}
+
+header{
+    padding:60px 20px;
+}
+
+h1{
+    font-size:50px;
+    color:#00f5ff;
+    text-shadow:0 0 25px #00f5ff;
+}
+
+.subtitle{
+    color:#aaa;
+    margin-top:10px;
+    font-size:18px;
+}
+
+/* PROFILE MAX */
+.profile-wrapper{
+    position:relative;
+    width:240px;
+    height:240px;
+    margin:50px auto;
+}
+
+.profile-max{
+    width:210px;
+    height:210px;
+    border-radius:50%;
+    object-fit:cover;
+    position:absolute;
+    top:15px;
+    left:15px;
+    z-index:2;
+    border:4px solid #000;
+    box-shadow:0 0 40px #00f5ff;
+    transition:0.4s ease;
+}
+
+.profile-max:hover{
+    transform:scale(1.08);
+    box-shadow:0 0 80px #ffffff;
+}
+
+.profile-ring{
+    position:absolute;
+    width:240px;
+    height:240px;
+    border-radius:50%;
+    background:conic-gradient(#00f5ff, #ff00ff, #00f5ff);
+    animation:spin 4s linear infinite;
+    z-index:1;
+}
+
+@keyframes spin{
+    0%{ transform:rotate(0deg); }
+    100%{ transform:rotate(360deg); }
+}
+
+/* Sections */
+.section{
+    padding:60px 20px;
+}
+
+.card{
+    background:rgba(255,255,255,0.05);
+    margin:20px auto;
+    padding:30px;
+    max-width:800px;
+    border-radius:20px;
+    box-shadow:0 0 25px rgba(0,255,255,0.3);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:scale(1.03);
+    box-shadow:0 0 50px #00f5ff;
+}
+
+button{
+    padding:15px 40px;
+    border:none;
+    border-radius:30px;
+    background:#00f5ff;
+    color:black;
+    font-weight:bold;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    background:white;
+    transform:scale(1.1);
+}
+
+footer{
+    padding:30px;
+    background:#000;
+    font-size:14px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>WAEL BRIKI</h1>
+    <div class="subtitle">Developer | Cyber Security Enthusiast | Founder</div>
+
+    <!-- PROFILE MAX STYLE -->
+    <div class="profile-wrapper">
+        <div class="profile-ring"></div>
+        <img src="PUT-YOUR-IMAGE-LINK-HERE" alt="Wael Briki" class="profile-max">
+    </div>
+</header>
+
+<section class="section">
+
+<div class="card">
+<h2>About Me</h2>
+<p>
+Passionate about technology, operating systems development,
+cybersecurity concepts and futuristic digital projects.
+Building innovative systems and powerful designs.
+</p>
+</div>
+
+<div class="card">
+<h2>Projects</h2>
+<p>✔ REZ OS</p>
+<p>✔ REZTECH SYSTEM</p>
+<p>✔ Secure My Phone</p>
+<p>✔ Cybersecurity Content</p>
+</div>
+
+<div class="card">
+<h2>Skills</h2>
+<p>HTML • CSS • Linux • System Design • Security Concepts</p>
+</div>
+
+<div class="card">
+<h2>Contact</h2>
+<p>Email: your@email.com</p>
+<p>GitHub: github.com/yourusername</p>
+<br>
+<button onclick="alert('Welcome to Wael Official World 👑')">
+ENTER MY WORLD
+</button>
+</div>
+
+</section>
+
+<footer>
+© 2026 Wael Briki ® | All Rights Reserved
+</footer>
+
+</body>
+</html>
